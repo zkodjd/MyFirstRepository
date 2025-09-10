@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品中心</title>
+	<link rel="stylesheet" href="css/new_file.css" />
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">闲转二手</div>
+				<div id="showUsername"></div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+						<li><a href="#">商品中心</a></li>
+                        <li><a href="addProduct.html">发布商品</a></li>
+                        <li><a href="#">我的闲置</a></li>
+                        <li><a href="#">消息中心</a></li>
+                        <li><a href="PersonalCenter.html">个人中心</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="search-bar">
+            <input type="text" placeholder="搜索你想要的商品..." id="content">
+            <button id="search" onclick="search()">🔍搜索</button>
+        </div>
+		<div class="images" id="images"></div>
+        <div class="categories">
+            <button class="category" onclick="importGoodsHTML('全部')">全部</button>
+            <button class="category" onclick="importGoodsHTML('数码电子')">数码电子</button>
+            <button class="category" onclick="importGoodsHTML('家用电器')">家用电器</button>
+            <button class="category" onclick="importGoodsHTML('服饰鞋包')">服饰鞋包</button>
+            <button class="category" onclick="importGoodsHTML('图书教材')">图书教材</button>
+            <button class="category" onclick="importGoodsHTML('家具家居')">家具家居</button>
+            <button class="category" onclick="importGoodsHTML('运动户外')">运动户外</button>
+            <button class="category" onclick="importGoodsHTML('美妆个护')">美妆个护</button>
+        </div>
+
+        <div class="products" id="products">
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="index.html">关于我们</a>
+                <a href="#">用户协议</a>
+                <a href="contact.html">联系我们</a>
+            </div>
+            <p>© 2025 闲转二手交易平台 版权所有</p>
+        </div>
+    </footer>
+</body>
+	<script src="js/functions.js"></script>
+	<script>
+		initProducts();
+		showUsername();
+		document.getElementById("products").innerHTML=importAllGoodsHTML();
+	</script>
+</html>

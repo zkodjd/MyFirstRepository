@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人设置</title>
+    <link rel="stylesheet" href="css/new_file.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">闲转二手</div>
+			<div id="showUsername"></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="ProductCenter.html">商品中心</a></li>
+                    <li><a href="addProduct.html">发布商品</a></li>
+                    <li><a href="#">我的闲置</a></li>
+                    <li><a href="#">消息中心</a></li>
+                    <li><a href="#">个人中心</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="function-section">
+        <button onclick="showSpan('changePwd')">修改密码</button>
+        <button onclick="showSpan('changeEmail')">修改邮箱</button>
+        <button onclick="logout()">退出登录</button>
+    </div>
+
+    <div class="content">
+        <span id="changePwd" style="display: none;">
+			<label for="name">输入用户名:</label>
+			<input type="text" id="name" placeholder="输入用户名">
+            <label for="oldPwd">输入之前的密码:</label>
+            <input type="password" id="oldPwd" placeholder="输入之前的密码">
+            
+            <label for="newPwd">输入修改后的密码:</label>
+            <input type="password" id="newPwd" placeholder="输入修改后的密码">
+            
+            <label for="confirmPwd">确认密码:</label>
+            <input type="password" id="confirmPwd" placeholder="确认密码">
+            
+            <button type="submit" id="submitPwd" onclick="changePwd()">提交</button>
+        </span>
+
+        <span id="changeEmail" style="display: none;">
+            <label for="Email">输入修改后的邮箱地址:</label>
+            <input type="email" id="Email" placeholder="输入修改后的邮箱地址">
+            <button type="submit" id="submitEmail" onclick="changeEmail()">提交</button>
+        </span>
+    </div>
+    <script src="js/functions.js"></script>
+	<script>showUsername();</script>
+</body>
+</html>

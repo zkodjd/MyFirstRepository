@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品发布页面</title>
+	<link rel="stylesheet" href="css/new_file.css" />
+</head>
+<body>
+	<header>
+	    <div class="container">
+	        <div class="header-content">
+	            <div class="logo">闲转二手</div>
+				<div id="showUsername"></div>
+	            <nav>
+	                <ul>
+	                    <li><a href="index.html">首页</a></li>
+						<li><a href="ProductCenter.html">商品中心</a></li>
+	                    <li><a href="#">发布商品</a></li>
+	                    <li><a href="#">我的闲置</a></li>
+	                    <li><a href="#">消息中心</a></li>
+	                    <li><a href="PersonalCenter.html">个人中心</a></li>
+	                </ul>
+	            </nav>
+	        </div>
+	    </div>
+	</header>
+    <div class="container1">
+        <h2>发布新商品</h2>
+        <div id="formContainer">
+            <div class="form-group">
+                <label>商品类型：</label>
+                <div class="radio-group" id="typeContainer"></div>
+                <div id="typeError">请选择商品类型</div>
+            </div>
+
+            <div class="form-group">
+                <label>商品名称：</label>
+                <input type="text" id="productName" placeholder="推荐输入 商品+成色">
+                <div id="nameError">请输入商品名称</div>
+            </div>
+
+            <div class="form-group">
+                <label>商品价格：</label>
+                <input type="number" id="productPrice" placeholder="请输入商品价格" min="0" step="0.01">
+                <div id="priceError">请输入有效价格</div>
+            </div>
+
+            <div class="form-group">
+                <label>商品图片：</label>
+                <input type="file" id="imageUpload" accept="image/*">
+                <div id="imageError">请选择商品图片</div>
+            </div>
+
+            <button id="submitBtn">发布商品</button>
+        </div>
+    </div>
+	<script src="js/functions.js"></script>
+	<script>
+		showUsername();
+		addProduct();
+	</script>
+</body>
+</html>
